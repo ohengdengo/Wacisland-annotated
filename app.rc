@@ -1,0 +1,28 @@
+#include "wacisland-version.h"
+
+1 ICON "assets/wacisland.ico"
+1 24 "app.manifest"
+
+1 VERSIONINFO
+FILEVERSION WACISLAND_VERSION
+PRODUCTVERSION WACISLAND_VERSION
+FILEOS 0x00040004
+FILETYPE 1
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "Wacisland"
+            VALUE "ProductName", "Wacisland"
+            VALUE "InternalName", "Wacisland"
+            VALUE "OriginalFilename", "Wacisland.exe"
+            VALUE "FileVersion", WACISLAND_VERSION_TEXT
+            VALUE "ProductVersion", WACISLAND_VERSION_TEXT
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END

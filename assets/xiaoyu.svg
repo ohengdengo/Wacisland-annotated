@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1.65 -1.15 3.30 2.30" width="256" height="178">
+  <!-- Xiaoyu Assistant 3-node vector rig reference asset (Body + LeftHand + RightHand) -->
+  <g id="node-body">
+    <path d="M 0,-1.00 C 0.56,-1.00 0.96,-0.62 1.02,-0.12 C 1.07,0.34 1.04,0.82 0.78,0.97 C 0.64,1.03 0.44,0.98 0.24,0.935 C 0.12,0.912 0.06,0.908 0,0.908 C -0.06,0.908 -0.12,0.912 -0.24,0.935 C -0.44,0.98 -0.64,1.03 -0.78,0.97 C -1.04,0.82 -1.07,0.34 -1.02,-0.12 C -0.96,-0.62 -0.56,-1.00 0,-1.00 Z" fill="#FFFFFF"/>
+    <rect x="-0.459" y="-0.463" width="0.268" height="0.594" rx="0.134" fill="#121216"/>
+    <rect x="0.191" y="-0.463" width="0.268" height="0.594" rx="0.134" fill="#121216"/>
+  </g>
+  <g id="node-left-hand" transform="translate(-1.32, 0.24)">
+    <ellipse cx="0" cy="0" rx="0.155" ry="0.124" fill="#FFFFFF"/>
+  </g>
+  <g id="node-right-hand" transform="translate(1.32, 0.24)">
+    <ellipse cx="0" cy="0" rx="0.155" ry="0.124" fill="#FFFFFF"/>
+  </g>
+</svg>

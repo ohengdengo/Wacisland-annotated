@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Matte Obsidian Squircle Base -->
+  <rect x="16" y="16" width="224" height="224" rx="52" fill="#141417"/>
+  <rect x="17.5" y="17.5" width="221" height="221" rx="50.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="3"/>
+  <!-- Crisp Minimalist Dynamic Island Capsule -->
+  <rect x="44" y="98" width="168" height="60" rx="30" fill="#F4F4F5"/>
+  <!-- Minimalist Sensor Dot -->
+  <circle cx="76" cy="128" r="11" fill="#141417"/>
+  <!-- Minimalist 3-Bar Waveform Cutout -->
+  <rect x="148" y="120" width="8" height="16" rx="4" fill="#141417"/>
+  <rect x="164" y="112" width="8" height="32" rx="4" fill="#141417"/>
+  <rect x="180" y="122" width="8" height="12" rx="4" fill="#141417"/>
+</svg>
